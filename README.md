@@ -1,6 +1,6 @@
 # Omkaram Govardhan Raju | Developer Portfolio
 
-[![Portfolio Live](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-success?style=flat-square&logo=github)](https://govardhan728.github.io/portfolio/)
+[![Portfolio Live](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-success?style=flat-square&logo=github)](https://govardhan728.github.io/Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/omkaram-govardhan-raju-aab285298/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=flat-square&logo=github)](https://github.com/govardhan728)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-red?style=flat-square&logo=gmail)](mailto:govardhanraju26@gmail.com)
@@ -11,7 +11,7 @@ Welcome to the official repository for my personal developer portfolio website. 
 
 ## 🌐 Live Website
 
-- **Live URL:** [https://govardhan728.github.io/portfolio/](https://govardhan728.github.io/portfolio/)
+- **Live URL:** [https://govardhan728.github.io/Portfolio/](https://govardhan728.github.io/Portfolio/)
 
 ---
 
